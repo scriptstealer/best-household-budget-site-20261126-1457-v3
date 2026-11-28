@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payday Planner — The Chen household</title>
+<meta name="description" content="Payday Planner: a zero-based, paycheck-to-paycheck household budget planner for the Chen family — paydays, envelopes, bills, the debt snowball and savings jars.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">A paper-ledger budget · December 2026</p>
+    <h1>Payday Planner</h1>
+    <p class="household">The Chen household — Daniel &amp; Priya · Noah, 8 · Mia, 5 · Homeowners</p>
+    <p class="household-line">Take-home pay <b>$6,200 a month</b> · two paychecks of <b>$3,100</b>, on the 1st and the 15th · Today: Thursday, December 3, 2026</p>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/paydays">Paydays</a>
+      <a href="#/envelopes">Envelopes</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/debt-free">Debt-free</a>
+      <a href="#/jars">Jars</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Payday Planner is a zero-based, paycheck-to-paycheck planner: every dollar of the Chens' $6,200 gets a job before the month begins. The plan, envelope spending, paid bills and jar balances are saved in this browser.</p>
+    <p><button type="button" id="reset-plan" class="ghost">Start December over</button> <span class="footnote">Resets the plan to the Chens' starting figures.</span></p>
+    <p class="footnote">A fictional household, made up for this planner. Figures are consistent throughout: bills $2,467 + envelopes $2,100 + debt minimums $465 + extra debt payment $250 + savings jars $918 = $6,200.</p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
